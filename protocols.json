@@ -1,0 +1,23 @@
+[
+  {
+    "id": "DEMO-ANC-01",
+    "title": "Antenatal follow-up register",
+    "keywords": ["antenatal", "pregnancy", "follow-up", "visit", "register", "pregnant"],
+    "demo_response": "DEMO CONTENT ONLY: Use the locally approved antenatal-care schedule and record the visit in the authorised register. This sample does not specify clinical checks or treatment. Replace it with a reviewed excerpt from your official protocol.",
+    "source": "Placeholder: add official antenatal-care protocol title, section and page"
+  },
+  {
+    "id": "DEMO-IMM-01",
+    "title": "Child immunisation record",
+    "keywords": ["child", "immunisation", "immunization", "vaccine", "vaccination", "due"],
+    "demo_response": "DEMO CONTENT ONLY: Check the child's due status against the locally approved immunisation schedule and update the authorised register. Do not use this placeholder to decide vaccine timing. Replace it with a reviewed official schedule.",
+    "source": "Placeholder: add official immunisation schedule title, section and page"
+  },
+  {
+    "id": "DEMO-CHRONIC-01",
+    "title": "Chronic disease follow-up register",
+    "keywords": ["chronic", "hypertension", "diabetes", "blood", "pressure", "follow-up"],
+    "demo_response": "DEMO CONTENT ONLY: Verify the next follow-up date using the approved programme instructions and record whether the visit was completed. This placeholder gives no diagnosis or treatment advice.",
+    "source": "Placeholder: add approved chronic-disease programme protocol title, section and page"
+  }
+]
