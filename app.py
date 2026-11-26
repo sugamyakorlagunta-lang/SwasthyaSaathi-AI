@@ -7,7 +7,7 @@ import re
 
 app = Flask(__name__)
 ROOT = Path(__file__).parent
-DATA = ROOT / "data"
+DATA = ROOT 
 
 with open(DATA / "protocols.json", encoding="utf-8") as f:
     PROTOCOLS = json.load(f)
